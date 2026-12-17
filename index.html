@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eight classic WordPress themes by Araz Gray, with side-by-side English and Persian screenshots and links to each theme's source.">
+  <meta name="color-scheme" content="light dark">
+  <title>WordPress Themes by Araz Gray</title>
+  <link rel="canonical" href="https://arazgray.github.io/wp-themes/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #faf7f1;
+      --ink: #2b2522;
+      --muted: #605751;
+      --accent: #923a28;
+      --line: #d9cdc1;
+      --frame: #eee6db;
+      font: 100%/1.55 system-ui, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #211c19;
+        --ink: #f6eee6;
+        --muted: #cabdb0;
+        --accent: #ffab90;
+        --line: #52433b;
+        --frame: #322924;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    a { color: var(--accent); text-underline-offset: .23em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(72rem, calc(100% - 2 * clamp(.9rem, 4vw, 3rem))); margin-inline: auto; }
+    .mast, .theme-head, .site-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .5rem 1.75rem;
+    }
+    .mast { padding-block: 1.25rem; border-bottom: 1px solid var(--line); font-size: .9rem; }
+    .mast a:first-child { color: var(--ink); font-weight: 650; }
+    .intro { padding-block: clamp(2.5rem, 8vw, 5.5rem) 2rem; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; line-height: 1.05; margin: 0; }
+    h1 { font-size: clamp(2.55rem, 7vw, 6rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.75rem, 4vw, 3rem); letter-spacing: -.035em; }
+    .intro p { max-width: 36rem; color: var(--muted); margin: 1rem 0 1.35rem; }
+    .jump { display: flex; flex-wrap: wrap; gap: .55rem .7rem; }
+    .jump a { padding: .22rem .6rem; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; font-size: .9rem; }
+    .jump a:hover { border-color: var(--accent); }
+    .theme { border-top: 1px solid var(--line); padding-block: clamp(1.6rem, 4vw, 3rem); scroll-margin-top: 1rem; }
+    .theme-head p { color: var(--muted); margin: .45rem 0 0; }
+    .theme-head { margin-bottom: 1.15rem; }
+    .source { font-size: .9rem; font-weight: 600; white-space: nowrap; }
+    .previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.45rem, 2vw, 1.5rem); }
+    figure { margin: 0; min-width: 0; }
+    figcaption { color: var(--muted); font-size: clamp(.75rem, 2.7vw, .9rem); font-weight: 600; margin-bottom: .4rem; }
+    .shot { display: block; border: 1px solid var(--line); border-radius: 3px; background: var(--frame); }
+    .shot:hover { border-color: var(--accent); }
+    .shot img { display: block; width: 100%; height: auto; border-radius: inherit; }
+    .site-footer { padding-block: 1rem 2rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+    .skip { position: absolute; inset: 1rem auto auto 1rem; padding: .4rem .7rem; background: var(--paper); transform: translateY(-200%); }
+    .skip:focus { transform: none; z-index: 1; }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#themes">Skip to themes</a>
+  <header class="mast wrap">
+    <a href="https://arazgray.com/">Araz Gray</a>
+    <a href="https://github.com/arazgray/wp-themes">Gallery on GitHub</a>
+  </header>
+  <main class="wrap" id="themes">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">WordPress themes</h1>
+      <p>Eight classic themes, restored and tested on WordPress 7.2. English on the left, Persian on the right. Select a screenshot to see it full size.</p>
+      <nav class="jump" aria-label="Jump to a theme">
+        <a href="#rebellion">Rebellion</a>
+        <a href="#nihil">Nihil</a>
+        <a href="#tips">Tips</a>
+        <a href="#grayboy">Grayboy</a>
+        <a href="#lightboard">Lightboard</a>
+        <a href="#donext">DoNext</a>
+        <a href="#notepad">Notepad</a>
+        <a href="#classicweb">ClassicWeb</a>
+      </nav>
+    </section>
+
+    <article class="theme" id="rebellion">
+      <header class="theme-head">
+        <div><h2>Rebellion</h2><p>A personal journal with a lamplit masthead, red accents, and a sidebar for the newsletter and widgets.</p></div>
+        <a class="source" href="https://github.com/arazgray/rebellion" aria-label="Rebellion theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/rebellion-en.png"><img src="assets/screenshots/rebellion-en.png" width="1600" height="1100" alt="Rebellion in English, with the lamp header and a right-hand sidebar."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/rebellion-fa.png"><img src="assets/screenshots/rebellion-fa.png" width="1600" height="1100" alt="Rebellion in Persian, with the same lamp header and a left-hand sidebar."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="nihil">
+      <header class="theme-head">
+        <div><h2>Nihil</h2><p>A reading-focused blog with a woodland header, a round portrait, and gray article panels.</p></div>
+        <a class="source" href="https://github.com/arazgray/nihil" aria-label="Nihil theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/nihil-en.png"><img src="assets/screenshots/nihil-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Nihil in English, with a woodland photograph above the posts."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/nihil-fa.png"><img src="assets/screenshots/nihil-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Nihil in Persian, with its round portrait and right-aligned articles."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="tips">
+      <header class="theme-head">
+        <div><h2>Tips</h2><p>A theme for short CSS and interface tips. A search box sits in the masthead, and numbered badges mark each post.</p></div>
+        <a class="source" href="https://github.com/arazgray/tips" aria-label="Tips theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/tips-en.png"><img src="assets/screenshots/tips-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Tips in English, with numbered badges to the left of the CSS examples."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/tips-fa.png"><img src="assets/screenshots/tips-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Tips in Persian, with numbered badges to the right of the CSS examples."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="grayboy">
+      <header class="theme-head">
+        <div><h2>Grayboy</h2><p>A minimal personal blog with an uppercase masthead, a gray canvas, and a red navigation rail.</p></div>
+        <a class="source" href="https://github.com/arazgray/grayboy" aria-label="Grayboy theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/grayboy-en.png"><img src="assets/screenshots/grayboy-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Grayboy in English, with a sparse gray layout and red links on the left."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/grayboy-fa.png"><img src="assets/screenshots/grayboy-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Grayboy in Persian, with a centered masthead and red links on the right."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="lightboard">
+      <header class="theme-head">
+        <div><h2>Lightboard</h2><p>A reading layout with a soft banner and a centered article column, based on Daniel Yavari’s Shelfinfo design.</p></div>
+        <a class="source" href="https://github.com/arazgray/lightboard" aria-label="Lightboard theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/lightboard-en.png"><img src="assets/screenshots/lightboard-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Lightboard in English, with a pale banner and an article column between tags and bylines."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/lightboard-fa.png"><img src="assets/screenshots/lightboard-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Lightboard in Persian, with the same pale banner and mirrored metadata columns."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="donext">
+      <header class="theme-head">
+        <div><h2>DoNext</h2><p>A magazine-style grid with red category badges and room for a wide featured image on a sticky story.</p></div>
+        <a class="source" href="https://github.com/arazgray/donext" aria-label="DoNext theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/donext-en.png"><img src="assets/screenshots/donext-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="DoNext in English, with dark story cards flowing left to right."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/donext-fa.png"><img src="assets/screenshots/donext-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="DoNext in Persian, with dark story cards flowing right to left."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="notepad">
+      <header class="theme-head">
+        <div><h2>Notepad</h2><p>A spiral-bound journal set on a wooden desk, with paper tabs and a clipped portrait.</p></div>
+        <a class="source" href="https://github.com/arazgray/notepad" aria-label="Notepad theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/notepad-en.png"><img src="assets/screenshots/notepad-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Notepad in English, with the wooden desk, notebook binding, and portrait."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/notepad-fa.png"><img src="assets/screenshots/notepad-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Notepad in Persian, with right-aligned tabs on the same notebook artwork."></a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="theme" id="classicweb">
+      <header class="theme-head">
+        <div><h2>ClassicWeb</h2><p>The Heshzad weblog layout: a dark navigation bar, date badges, and a widget sidebar.</p></div>
+        <a class="source" href="https://github.com/arazgray/classicweb" aria-label="ClassicWeb theme repository">Theme repository &rarr;</a>
+      </header>
+      <div class="previews">
+        <figure>
+          <figcaption>English · LTR</figcaption>
+          <a class="shot" href="assets/screenshots/classicweb-en.png"><img src="assets/screenshots/classicweb-en.png" width="1600" height="1100" loading="lazy" decoding="async" alt="ClassicWeb in English, with date badges and a right-hand widget sidebar."></a>
+        </figure>
+        <figure>
+          <figcaption><bdi lang="fa" dir="rtl">فارسی</bdi> · RTL</figcaption>
+          <a class="shot" href="assets/screenshots/classicweb-fa.png"><img src="assets/screenshots/classicweb-fa.png" width="1600" height="1100" loading="lazy" decoding="async" alt="ClassicWeb in Persian, with date badges and a left-hand widget sidebar."></a>
+        </figure>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer wrap">
+    <span>WordPress themes by <a href="https://arazgray.com/">Araz Gray</a></span>
+    <a href="#top">Back to top &uarr;</a>
+  </footer>
+</body>
+</html>
