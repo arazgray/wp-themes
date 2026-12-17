@@ -9,7 +9,7 @@ Eight classic WordPress themes, restored and tested on WordPress 7.2. Each theme
 - **LTR:** English, Türkçe, Azerbaijani
 - **RTL:** <bdi lang="fa" dir="rtl">فارسی</bdi>, <bdi lang="azb" dir="rtl">آذربایجان تۆرکجه‌سی</bdi>
 
-The language picker is on each theme’s `theme-language-settings` branch. Choose a language under **Appearance → Theme Settings → Theme Language**.
+Choose a language under **Appearance → Theme Settings → Theme Language**.
 
 [Rebellion](#rebellion) · [Nihil](#nihil) · [Tips](#tips) · [Grayboy](#grayboy) · [Lightboard](#lightboard) · [DoNext](#donext) · [Notepad](#notepad) · [ClassicWeb](#classicweb)
 
