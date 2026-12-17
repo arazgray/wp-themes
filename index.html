@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Eight classic WordPress themes by Araz Gray, with side-by-side LTR and RTL screenshots and links to each theme's source.">
+  <meta name="description" content="Eight classic WordPress themes by Araz Gray, with five interface languages, side-by-side LTR and RTL screenshots, and links to each theme's source.">
   <meta name="color-scheme" content="light dark">
   <title>WordPress Themes by Araz Gray</title>
   <link rel="canonical" href="https://arazgray.github.io/wp-themes/">
@@ -35,7 +35,7 @@
     a { color: var(--accent); text-underline-offset: .23em; }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     .wrap { width: min(72rem, calc(100% - 2 * clamp(.9rem, 4vw, 3rem))); margin-inline: auto; }
-    .mast, .theme-head, .site-footer {
+    .mast, .site-footer {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
@@ -49,13 +49,15 @@
     h1 { font-size: clamp(2.55rem, 7vw, 6rem); letter-spacing: -.045em; }
     h2 { font-size: clamp(1.75rem, 4vw, 3rem); letter-spacing: -.035em; }
     .intro p { max-width: 36rem; color: var(--muted); margin: 1rem 0 1.35rem; }
+    .intro .languages { margin-bottom: .5rem; }
+    .intro .language-note { font-size: .9rem; margin-top: 0; }
     .jump { display: flex; flex-wrap: wrap; gap: .55rem .7rem; }
     .jump a { padding: .22rem .6rem; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; font-size: .9rem; }
     .jump a:hover { border-color: var(--accent); }
     .theme { border-top: 1px solid var(--line); padding-block: clamp(1.6rem, 4vw, 3rem); scroll-margin-top: 1rem; }
     .theme-head p { color: var(--muted); margin: .45rem 0 0; }
     .theme-head { margin-bottom: 1.15rem; }
-    .source { font-size: .9rem; font-weight: 600; white-space: nowrap; }
+    .theme-head h2 a { text-decoration-thickness: .045em; text-underline-offset: .15em; }
     .previews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.45rem, 2vw, 1.5rem); }
     figure { margin: 0; min-width: 0; }
     figcaption { color: var(--muted); font-size: clamp(.75rem, 2.7vw, .9rem); font-weight: 600; margin-bottom: .4rem; }
@@ -77,6 +79,12 @@
     <section class="intro" aria-labelledby="page-title">
       <h1 id="page-title">WordPress themes</h1>
       <p>Eight classic themes, restored and tested on WordPress 7.2. Compare the LTR and RTL layouts side by side, or select a screenshot to see it full size.</p>
+      <p class="languages">
+        <strong>Supported languages in all eight themes</strong><br>
+        <strong>LTR:</strong> English, <span lang="tr">Türkçe</span>, Azerbaijani<br>
+        <strong>RTL:</strong> <bdi lang="fa" dir="rtl">فارسی</bdi>, <bdi lang="azb" dir="rtl">آذربایجان تۆرکجه‌سی</bdi>
+      </p>
+      <p class="language-note">The language picker is on each theme’s <code>theme-language-settings</code> branch. Choose a language under <strong>Appearance → Theme Settings → Theme Language</strong>.</p>
       <nav class="jump" aria-label="Jump to a theme">
         <a href="#rebellion">Rebellion</a>
         <a href="#nihil">Nihil</a>
@@ -91,8 +99,8 @@
 
     <article class="theme" id="rebellion">
       <header class="theme-head">
-        <div><h2>Rebellion</h2><p>A personal journal with a lamplit masthead, red accents, and a sidebar for the newsletter and widgets.</p></div>
-        <a class="source" href="https://github.com/arazgray/rebellion" aria-label="Rebellion theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/rebellion">Rebellion</a></h2>
+        <p>A personal journal with a lamplit masthead, red accents, and a sidebar for the newsletter and widgets.</p>
       </header>
       <div class="previews">
         <figure>
@@ -108,8 +116,8 @@
 
     <article class="theme" id="nihil">
       <header class="theme-head">
-        <div><h2>Nihil</h2><p>A reading-focused blog with a woodland header, a round portrait, and gray article panels.</p></div>
-        <a class="source" href="https://github.com/arazgray/nihil" aria-label="Nihil theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/nihil">Nihil</a></h2>
+        <p>A reading-focused blog with a woodland header, a round portrait, and gray article panels.</p>
       </header>
       <div class="previews">
         <figure>
@@ -125,8 +133,8 @@
 
     <article class="theme" id="tips">
       <header class="theme-head">
-        <div><h2>Tips</h2><p>A theme for short CSS and interface tips. A search box sits in the masthead, and numbered badges mark each post.</p></div>
-        <a class="source" href="https://github.com/arazgray/tips" aria-label="Tips theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/tips">Tips</a></h2>
+        <p>A theme for short CSS and interface tips. A search box sits in the masthead, and numbered badges mark each post.</p>
       </header>
       <div class="previews">
         <figure>
@@ -142,8 +150,8 @@
 
     <article class="theme" id="grayboy">
       <header class="theme-head">
-        <div><h2>Grayboy</h2><p>A minimal personal blog with an uppercase masthead, a gray canvas, and a red navigation rail.</p></div>
-        <a class="source" href="https://github.com/arazgray/grayboy" aria-label="Grayboy theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/grayboy">Grayboy</a></h2>
+        <p>A minimal personal blog with an uppercase masthead, a gray canvas, and a red navigation rail.</p>
       </header>
       <div class="previews">
         <figure>
@@ -159,8 +167,8 @@
 
     <article class="theme" id="lightboard">
       <header class="theme-head">
-        <div><h2>Lightboard</h2><p>A reading layout with a soft banner and a centered article column, based on Daniel Yavari’s Shelfinfo design.</p></div>
-        <a class="source" href="https://github.com/arazgray/lightboard" aria-label="Lightboard theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/lightboard">Lightboard</a></h2>
+        <p>A reading layout with a soft banner and a centered article column, based on Daniel Yavari’s Shelfinfo design.</p>
       </header>
       <div class="previews">
         <figure>
@@ -176,8 +184,8 @@
 
     <article class="theme" id="donext">
       <header class="theme-head">
-        <div><h2>DoNext</h2><p>A magazine-style grid with red category badges and room for a wide featured image on a sticky story.</p></div>
-        <a class="source" href="https://github.com/arazgray/donext" aria-label="DoNext theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/donext">DoNext</a></h2>
+        <p>A magazine-style grid with red category badges and room for a wide featured image on a sticky story.</p>
       </header>
       <div class="previews">
         <figure>
@@ -193,8 +201,8 @@
 
     <article class="theme" id="notepad">
       <header class="theme-head">
-        <div><h2>Notepad</h2><p>A spiral-bound journal set on a wooden desk, with paper tabs and a clipped portrait.</p></div>
-        <a class="source" href="https://github.com/arazgray/notepad" aria-label="Notepad theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/notepad">Notepad</a></h2>
+        <p>A spiral-bound journal set on a wooden desk, with paper tabs and a clipped portrait.</p>
       </header>
       <div class="previews">
         <figure>
@@ -210,8 +218,8 @@
 
     <article class="theme" id="classicweb">
       <header class="theme-head">
-        <div><h2>ClassicWeb</h2><p>The Heshzad weblog layout: a dark navigation bar, date badges, and a widget sidebar.</p></div>
-        <a class="source" href="https://github.com/arazgray/classicweb" aria-label="ClassicWeb theme repository">Theme repository &rarr;</a>
+        <h2><a href="https://github.com/arazgray/classicweb">ClassicWeb</a></h2>
+        <p>The Heshzad weblog layout: a dark navigation bar, date badges, and a widget sidebar.</p>
       </header>
       <div class="previews">
         <figure>
